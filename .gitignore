@@ -1,0 +1,9 @@
+/.agents/
+/third_party/
+/build/
+/dist/
+/.cache/
+*.user
+/tools/local.cmd
+*.log
+/configure.cmd

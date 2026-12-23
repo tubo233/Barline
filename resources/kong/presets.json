@@ -1,0 +1,106 @@
+[
+  {"id":"qudi_sus","name":"竹笛·曲笛长音","family":"winds","patch":"DiZi/01CMedLeg","takes":["01CMedLeg1-2003M1","01CMedLeg2-2003M1"],"release":0.06,"gain_db":0.0,"low":62,"high":96,"articulation":"长音"},
+  {"id":"qudi_stac","name":"竹笛·曲笛短音","family":"winds","patch":"DiZi/16D-HStac","takes":["21D-HStac1-2012M1","21D-HStac2-2012M1"],"release":0.04,"gain_db":0.0,"low":72,"high":99,"articulation":"短音"},
+  {"id":"qudi_flutter","name":"竹笛·花舌","family":"winds","patch":"DiZi/20MedFlutterLeg","takes":["27MedFlutterLeg1-2008M1","27MedFlutterLeg2-2008M1"],"release":0.06,"gain_db":0.0,"low":67,"high":103,"articulation":"颤音"},
+  {"id":"bangdi_sus","name":"竹笛·梆笛长音","family":"winds","patch":"DiZi/Chinee Bang Di","takes":["High Keystitch A","High Keystitch D"],"release":0.06,"gain_db":-1.0,"low":71,"high":98,"articulation":"长音"},
+
+  {"id":"xiao_sus","name":"箫·揉弦长音","family":"winds","patch":"Xiao/01SusVibLeg","takes":["01SusVibLeg1-1010M1","01SusVibLeg2-1010M1","01SusVibLeg3-1010M1","01SusVibLeg4-1010M1"],"release":0.10,"gain_db":0.0,"low":57,"high":91,"articulation":"长音"},
+  {"id":"xiao_stac","name":"箫·短音","family":"winds","patch":"Xiao/08StacLeg","takes":["14StacLeg0-1010M1","14StacLeg2-1010M1"],"release":0.05,"gain_db":0.0,"low":57,"high":91,"articulation":"短音"},
+
+  {"id":"sheng_soft","name":"笙·柔音长音","family":"winds","patch":"Sheng/01vibSoftLeg","takes":["01vibSoftLeg1-2005m1"],"release":0.14,"gain_db":0.0,"low":52,"high":95,"articulation":"长音"},
+  {"id":"sheng_hard","name":"笙·强奏长音","family":"winds","patch":"Sheng/02SusHardLeg","takes":["02SusHardLeg5-2005m1"],"release":0.12,"gain_db":-1.0,"low":52,"high":86,"articulation":"长音"},
+  {"id":"sheng_flutter","name":"笙·花舌","family":"winds","patch":"Sheng/06Flutter","takes":["06Flutter2-2005m1"],"release":0.12,"gain_db":-0.5,"low":59,"high":78,"articulation":"颤音"},
+  {"id":"sheng_stac","name":"笙·短音","family":"winds","patch":"Sheng/09Stac","takes":["11Stac2-2005m1"],"release":0.06,"gain_db":0.0,"low":52,"high":86,"articulation":"短音"},
+
+  {"id":"suona_d_sus","name":"唢呐(D)·长音","family":"winds","patch":"SuoNa/01DSusLeg","takes":["01DSusLeg2-2008m1","01DSusLeg4-2008m1","01DSusLeg6-2008m1"],"release":0.07,"gain_db":-3.0,"low":68,"high":99,"articulation":"长音"},
+  {"id":"suona_g_sus","name":"唢呐(G)·长音","family":"winds","patch":"SuoNa/04GSusLeg","takes":["06GSusLeg2-2001m1","06GSusLeg4-2001m1","06GSusLeg6-2001m1"],"release":0.07,"gain_db":-3.0,"low":61,"high":92,"articulation":"长音"},
+  {"id":"suona_vib","name":"唢呐·揉弦长音","family":"winds","patch":"SuoNa/14DMedVibLeg","takes":["16DMedVibLeg1-2008m1","16DMedVibLeg2-2008m1","16DMedVibLeg4-2008m1"],"release":0.07,"gain_db":-3.0,"low":68,"high":99,"articulation":"长音"},
+  {"id":"suona_stac","name":"唢呐·短音","family":"winds","patch":"SuoNa/07DStac","takes":["09DStac1-2008m1","09DStac2-2008m1"],"release":0.04,"gain_db":-2.5,"low":68,"high":99,"articulation":"短音"},
+  {"id":"suona_flutter","name":"唢呐·花舌","family":"winds","patch":"SuoNa/08Flutter","takes":["10Flutter4-2008m1","10Flutter6-2008m1"],"release":0.06,"gain_db":-3.0,"low":68,"high":99,"articulation":"颤音"},
+
+  {"id":"guanzi_sus","name":"管子·长音","family":"winds","patch":"GuanZi/GuanZi-a","takes":["GuanZi-a","GuanZi-b","GuanZi-d","GuanZi-f"],"release":0.06,"gain_db":-1.5,"low":60,"high":91,"articulation":"长音"},
+
+  {"id":"bawu_soft","name":"巴乌·柔音长音","family":"winds","patch":"BaWu/01Vibsoft1+Re","takes":["01Vibsoft2-3003M1"],"release":0.08,"gain_db":0.0,"low":62,"high":79,"articulation":"长音"},
+  {"id":"bawu_loud","name":"巴乌·强奏长音","family":"winds","patch":"BaWu/06Vibloud+Re","takes":["06Vibloud2-3003M1","06Vibloud4-3003M1"],"release":0.08,"gain_db":-0.5,"low":62,"high":79,"articulation":"长音"},
+  {"id":"bawu_stac","name":"巴乌·短音","family":"winds","patch":"BaWu/10Stac+Re","takes":["12Stac1-3003M1"],"release":0.05,"gain_db":0.0,"low":62,"high":79,"articulation":"短音"},
+
+  {"id":"hulusi_sus","name":"葫芦丝·长音","family":"winds","patch":"HuLuSi/01CSusLeg","takes":["01CSusLeg1-3003m1","01CSusLeg2-3003m1"],"release":0.08,"gain_db":0.0,"low":62,"high":84,"articulation":"长音"},
+  {"id":"hulusi_vib","name":"葫芦丝·揉弦长音","family":"winds","patch":"HuLuSi/02CVibLeg","takes":["02CVibLeg1-3003m1","02CVibLeg2-3003m1","02CVibLeg3-3003m1"],"release":0.08,"gain_db":0.0,"low":62,"high":84,"articulation":"长音"},
+  {"id":"hulusi_stac","name":"葫芦丝·短音","family":"winds","patch":"HuLuSi/06CStacLeg","takes":["13CStacLeg1-3003m1"],"release":0.05,"gain_db":0.0,"low":62,"high":84,"articulation":"短音"},
+
+  {"id":"xun_vib","name":"埙·揉弦长音","family":"winds","patch":"Xun/04SusVibLeg","takes":["04SusVibLeg1V127-2008M1","05SusVibLeg2V127-2008M1"],"release":0.18,"gain_db":1.5,"low":55,"high":76,"articulation":"长音"},
+  {"id":"xun_still","name":"埙·平直长音","family":"winds","patch":"Xun/10VibStillLeg","takes":["22VibStillLeg1-2008M1"],"release":0.18,"gain_db":1.5,"low":55,"high":76,"articulation":"长音"},
+
+  {"id":"erhu_vib","name":"二胡·揉弦长音","family":"bowed","patch":"ErHu II/01VibLeg","takes":["01VibLeg1-2011M1","01VibLeg6-2011M1","01VibLeg7-2011M1","02VibLeg2-2011M1"],"release":0.12,"gain_db":0.0,"low":58,"high":91,"articulation":"长音"},
+  {"id":"erhu_mp","name":"二胡·轻奏长音","family":"bowed","patch":"ErHu I/01SusMpLeg","takes":["01SusMpLeg1-2011M1","01SusMpLeg2-2011M1","01SusMpLeg3-2011M1"],"release":0.12,"gain_db":0.5,"low":58,"high":91,"articulation":"长音"},
+  {"id":"erhu_mf","name":"二胡·中强长音","family":"bowed","patch":"ErHu I/02SusMfLeg","takes":["02SusMfLeg1-2011M1","02SusMfLeg2-2011M1","02SusMfLeg4-2011M1","02SusMfLeg5-2011M1"],"release":0.12,"gain_db":-0.5,"low":58,"high":91,"articulation":"长音"},
+  {"id":"erhu_stac","name":"二胡·短弓","family":"bowed","patch":"ErHu I/12Bow+Stac","takes":["18Stac1-2011M1"],"release":0.06,"gain_db":0.0,"low":58,"high":91,"articulation":"短音"},
+  {"id":"erhu_trem","name":"二胡·颤弓","family":"bowed","patch":"ErHu II/09TremoloPf+TrillVel","takes":["14TremoloPf1-2011M1","14TremoloPf2-2011M1"],"release":0.12,"gain_db":0.0,"low":58,"high":93,"articulation":"震音"},
+
+  {"id":"zhonghu_vib","name":"中胡·揉弦长音","family":"bowed","patch":"ZhongHu/01VibLeg","takes":["01VibLeg1A-2005M1"],"release":0.12,"gain_db":0.0,"low":52,"high":84,"articulation":"长音"},
+  {"id":"zhonghu_sus","name":"中胡·长音","family":"bowed","patch":"ZhongHu/08MedSusLeg","takes":["08MedSusLeg5-2005M1"],"release":0.12,"gain_db":0.0,"low":52,"high":78,"articulation":"长音"},
+  {"id":"zhonghu_stac","name":"中胡·短弓","family":"bowed","patch":"ZhongHu/11Stac","takes":["13Stac2-2005M1"],"release":0.06,"gain_db":0.0,"low":57,"high":84,"articulation":"短音"},
+  {"id":"zhonghu_trem","name":"中胡·颤弓","family":"bowed","patch":"ZhongHu/12TremoloVel","takes":["14TremoloVel1-2005M1"],"release":0.12,"gain_db":0.0,"low":64,"high":83,"articulation":"震音"},
+
+  {"id":"gaohu_vib","name":"高胡·揉弦长音","family":"bowed","patch":"GaoHu/02MedVibLeg1","takes":["03MedVibLeg1-3005M1"],"release":0.11,"gain_db":-0.5,"low":64,"high":96,"articulation":"长音"},
+  {"id":"gaohu_stac","name":"高胡·短弓","family":"bowed","patch":"GaoHu/09Stac","takes":["16Stac2-3005M1"],"release":0.05,"gain_db":-0.5,"low":64,"high":96,"articulation":"短音"},
+
+  {"id":"banhu_sus","name":"板胡·长音","family":"bowed","patch":"Ban Hu/02SusBasic+Re","takes":["02SusBasic127-2010M1"],"release":0.10,"gain_db":-1.5,"low":70,"high":82,"articulation":"长音"},
+  {"id":"banhu_trem","name":"板胡·颤弓","family":"bowed","patch":"Ban Hu/11TremoloVelRe","takes":["19TremoloVel3-2010M1","19TremoloVel4-2010M1"],"release":0.12,"gain_db":-1.0,"low":69,"high":100,"articulation":"震音"},
+
+  {"id":"jinghu_sus","name":"京胡·长音","family":"bowed","patch":"Jing Hu/Jing Hu-a","takes":["01SusBasic1-3005M1","01SusBasic2-3005M1"],"release":0.10,"gain_db":-2.5,"low":64,"high":91,"articulation":"长音"},
+  {"id":"jinghu_stac","name":"京胡·短弓","family":"bowed","patch":"Jing Hu/Jing Hu-b","takes":["13Stac1-3005M1","13Stac2-3005M1","13Stac3-3005M1"],"release":0.05,"gain_db":-2.0,"low":64,"high":91,"articulation":"短音"},
+  {"id":"jinghu_trem","name":"京胡·颤弓","family":"bowed","patch":"Jing Hu/Jing Hu-a","takes":["06TremoloLeg2A-3005M1"],"release":0.12,"gain_db":-2.5,"low":64,"high":91,"articulation":"震音"},
+
+  {"id":"matouqin_sus","name":"马头琴·长音","family":"bowed","patch":"MaTouQin/01SoftLeg","takes":["01SoftLeg1-2005M1","01SoftLeg2-2005M1","01SoftLeg5-2005M1"],"release":0.14,"gain_db":0.0,"low":52,"high":84,"articulation":"长音"},
+  {"id":"matouqin_trill","name":"马头琴·颤音","family":"bowed","patch":"MaTouQin/02Mellow","takes":["03MellowTrill1-2005M1"],"release":0.14,"gain_db":0.0,"low":52,"high":84,"articulation":"颤音"},
+  {"id":"matouqin_stac","name":"马头琴·短弓","family":"bowed","patch":"MaTouQin/10Stac","takes":["13Stac1-2005m1"],"release":0.06,"gain_db":0.0,"low":52,"high":84,"articulation":"短音"},
+
+  {"id":"pipa_bright","name":"琵琶·亮音","family":"plucked","patch":"PiPa/11BrightSus","takes":["17BrightSus1-1008m1","17BrightSus2-1008m1"],"release":0.10,"gain_db":0.0,"low":43,"high":86,"articulation":"长音"},
+  {"id":"pipa_soft","name":"琵琶·柔音","family":"plucked","patch":"PiPa/10Soft","takes":["16SoftSus1-1008m1","16SoftSus2-1008m1","16SoftSus3-1008m1"],"release":0.10,"gain_db":0.0,"low":43,"high":86,"articulation":"长音"},
+  {"id":"pipa_vib","name":"琵琶·揉弦","family":"plucked","patch":"PiPa/04VibLeg","takes":["11VibLeg1-1008m1","11VibLeg3-1008m1","11VibLeg4-1008m1"],"release":0.12,"gain_db":0.0,"low":43,"high":86,"articulation":"长音"},
+  {"id":"pipa_roll","name":"琵琶·轮指","family":"plucked","patch":"PiPa/12RollVel","takes":["18RollVel2-2005m1","18RollVel5-2005m1"],"release":0.08,"gain_db":0.0,"low":52,"high":86,"articulation":"轮指"},
+
+  {"id":"sanxian_sus","name":"三弦·长音","family":"plucked","patch":"SanXian/SanXian-a","takes":["sx-a","sx-b"],"release":0.08,"gain_db":0.0,"low":43,"high":76,"articulation":"长音"},
+  {"id":"sanxian_stac","name":"三弦·短音","family":"plucked","patch":"SanXian/11Stac","takes":["14Stac1-2001M1"],"release":0.05,"gain_db":0.0,"low":36,"high":79,"articulation":"短音"},
+  {"id":"sanxian_roll","name":"三弦·轮指","family":"plucked","patch":"SanXian/13Roll","takes":["18Roll3-2001M1"],"release":0.10,"gain_db":0.0,"low":36,"high":79,"articulation":"轮指"},
+
+  {"id":"yangqin_sus","name":"扬琴·长音","family":"plucked","patch":"YangQin/01Sus","takes":["01Sus3-1006m1","01Sus6-1006m1"],"release":0.30,"gain_db":0.0,"low":41,"high":96,"articulation":"长音"},
+  {"id":"yangqin_roll","name":"扬琴·轮音","family":"plucked","patch":"YangQin/02susRoll","takes":["03susRoll1-1006m1","03susRoll2-1006m1"],"release":0.15,"gain_db":0.0,"low":41,"high":96,"articulation":"轮指"},
+  {"id":"yangqin_fanzhu","name":"扬琴·反竹","family":"plucked","patch":"YangQin/06Fanzhu","takes":["09Fanzhu1-3001m1","09Fanzhu2-3001m1"],"release":0.25,"gain_db":0.0,"low":60,"high":96,"articulation":"短音"},
+
+  {"id":"guzheng_sus","name":"古筝·长音","family":"plucked","patch":"GuZheng/01SusLeg","takes":["01SusLeg1-1001m1","01SusLeg2-1001m1","01SusLeg3-1001m1"],"release":0.45,"gain_db":0.0,"low":36,"high":88,"articulation":"长音"},
+  {"id":"guzheng_harm","name":"古筝·泛音","family":"plucked","patch":"GuZheng/19Harmonics","takes":["27Harmonics1-1001m1","27Harmonics2-1001m1"],"release":0.35,"gain_db":1.0,"low":51,"high":100,"articulation":"长音"},
+
+  {"id":"guqin_sus","name":"古琴·勾奏","family":"plucked","patch":"Gu Qin/02GouLeg2","takes":["02GouLeg2-1001M1"],"release":0.60,"gain_db":1.5,"low":36,"high":84,"articulation":"长音"},
+
+  {"id":"liuqin_sus","name":"柳琴·长音","family":"plucked","patch":"Liu Qin/01SusVelARe","takes":["01SusVelA1-2005M1"],"release":0.12,"gain_db":0.0,"low":54,"high":91,"articulation":"长音"},
+  {"id":"liuqin_roll","name":"柳琴·轮指","family":"plucked","patch":"Liu Qin/11Roll9+Re","takes":["13Roll1-2005M1"],"release":0.10,"gain_db":0.0,"low":60,"high":73,"articulation":"轮指"},
+
+  {"id":"bianzhong_sus","name":"编钟·长音","family":"keys","patch":"kong/zhong ling/bian zhong","takes":["bian zhong"],"release":1.50,"gain_db":0.0,"low":48,"high":72,"articulation":"长音"},
+
+  {
+    "id": "chinese_perc",
+    "name": "民族打击乐",
+    "family": "drums",
+    "patch": "kong/gu/da gu",
+    "takes": [],
+    "release": 0.35,
+    "gain_db": 0.0,
+    "low": 37,
+    "high": 56,
+    "articulation": "打击",
+    "kit": [
+      {"key": 37, "name": "板鼓", "patch": "kong/ban gu", "file": "ban gu 01.ncw"},
+      {"key": 41, "name": "大鼓", "patch": "kong/gu/da gu", "file": "da gu-1- 25.ncw"},
+      {"key": 43, "name": "堂鼓低", "patch": "kong/gu/tang gu", "file": "tang gu 2-23.ncw"},
+      {"key": 45, "name": "堂鼓高", "patch": "kong/gu/tang gu", "file": "tang gu 2-39.ncw"},
+      {"key": 47, "name": "排鼓低", "patch": "kong/gu/pai gu", "file": "pai gu 2-17.ncw"},
+      {"key": 48, "name": "排鼓中", "patch": "kong/gu/pai gu", "file": "pai gu 2-29.ncw"},
+      {"key": 50, "name": "排鼓高", "patch": "kong/gu/pai gu", "file": "pai gu 2-41.ncw"},
+      {"key": 49, "name": "钹", "patch": "kong/nao bo/di yin da bo", "file": "dydb1 (1).ncw"},
+      {"key": 52, "name": "大锣", "patch": "kong/Luo/di yin da luo", "file": "a (25).ncw"},
+      {"key": 56, "name": "小锣", "patch": "kong/Luo/gao yin luo", "file": "g (1).ncw"}
+    ]
+  }
+]
